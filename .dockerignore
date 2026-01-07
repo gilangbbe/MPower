@@ -1,0 +1,47 @@
+# Exclude unnecessary files from Docker context
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+llm_env/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Git
+.git/
+.gitignore
+
+# Data (will be mounted as volumes)
+data/vector_db/
+data/documents/*.pdf
+
+# Misc
+misc/
+*.log
+.DS_Store
+
+# Documentation
+README.md
+PERFORMANCE_REPORT.md
+*.md
+
+# Docker
+docker-compose.yml
+Dockerfile*
+.dockerignore

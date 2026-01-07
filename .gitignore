@@ -1,0 +1,4 @@
+.env
+/llm_env
+.DS_Store
+/LLM_Model
